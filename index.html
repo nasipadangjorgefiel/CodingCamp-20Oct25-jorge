@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <div class="logo">NERO</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#message">Message Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home" class="home-section">
+        <h1 id="welcome-text">Hi, Welcome To The Company Website</h1>
+        <p>Ini adalah company website yang berisi profile, portfolio, dan message us dibuat untuk tugas project Coding Camp RevoU</p>
+    </section>
+
+    <!-- Our Profile -->
+    <section id="profile" class="profile-section">
+        <h2>Our Profile</h2>
+        <div class="banner"></div>
+        <div class="about">
+            <h3>About The Company</h3>
+            <p>Kami adalah perusahaan kreatif yang fokus pada pengembangan solusi digital inovatif.
+                Kami berkomitmen memberikan layanan terbaik dalam desain, teknologi, dan strategi bisnis.</p>
+        </div>
+    
+        <div class="vision-mission">
+            <div>
+                <h3>Vision</h3>
+                <p>Menjadi perusahaan teknologi terkemuka yang berkontribusi positif untuk masyarakat digital global.</p>
+            </div>
+            <div>
+                <h3>Mission</h3>
+                <ul>
+                    <li>Menghasilkan produk inovatif dan bermanfaat.</li>
+                    <li>Mendukung pengembangan talenta digital.</li>
+                    <li>Meningkatkan efisiensi bisnis melalui teknologi.</li>
+                </ul>
+            </div>
+        </div>
+    
+        <div class="headquarters">
+            <h3>Our Headquarters</h3>
+            <div class="locations">
+                <div class="circle">Jakarta</div>
+                <div class="circle">Bandung</div>
+                <div class="circle">Surabaya</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="portfolio-section">
+        <h2>Our Portfolio</h2>
+        <p>Berikut adalah beberapa proyek unggulan yang telah kami kerjakan:</p>
+        <div class="portfolio-items">
+            <div class="portfolio-card">
+                <img src="" alt="Project 1">
+                <h4>Website Development</h4>
+                <p>Pembuatan website responsif untuk berbagai industri.</p>
+            </div>
+            <div class="portfolio-card">
+                <img src="" alt="Project 2">
+                <h4>Mobile App</h4>
+                <p>Aplikasi Android dan iOS untuk bisnis digital modern.</p>
+            </div>
+            <div class="portfolio-card">
+                <img src="" alt="Project 3">
+                <h4>Branding Design</h4>
+                <p>Desain logo dan identitas visual profesional.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message Us -->
+    <section id="message" class="message-section">
+        <h2>Message Us</h2>
+        <div class="form-container">
+            <form id="messageForm">
+                <label>Nama:</label>
+                <input type="text" id="name" placeholder="Nama">
+    
+                <label>Email:</label>
+                <input type="email" id="email" placeholder="Email">
+    
+                <label>Nomor HP:</label>
+                <input type="text" id="phone" placeholder="Nomor HP">
+    
+                <label>Pesan:</label>
+                <textarea id="messageText" placeholder="Pesan"></textarea>
+    
+                <button type="submit">Submit</button>
+            </form>
+    
+            <div class="result-box" id="resultBox">
+                <p><strong>Current Time:</strong> <span id="currentTime"></span></p>
+                <p><strong>Nama:</strong> <span id="resultName"></span></p>
+                <p><strong>Email:</strong> <span id="resultEmail"></span></p>
+                <p><strong>Nomor HP:</strong> <span id="resultPhone"></span></p>
+                <p><strong>Pesan:</strong> <span id="resultMessage"></span></p>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <p>Created by Jorge Fielnero Sauman</p>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
